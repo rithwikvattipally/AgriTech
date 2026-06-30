@@ -1,0 +1,2168 @@
+{
+  "by_state_soil_season": {
+    "Andhra Pradesh|Alluvial|Kharif": {
+      "fert": 4254298.02,
+      "pest": 5354.28,
+      "yield": 8.1975,
+      "prod": 195508.0
+    },
+    "Andhra Pradesh|Alluvial|Rabi": {
+      "fert": 456158.97,
+      "pest": 818.3,
+      "yield": 0.3617,
+      "prod": 1210.5
+    },
+    "Andhra Pradesh|Alluvial, Black Soil|Kharif": {
+      "fert": 2357113.42,
+      "pest": 4778.35,
+      "yield": 0.5865,
+      "prod": 11316.5
+    },
+    "Andhra Pradesh|Alluvial, Black Soil|Rabi": {
+      "fert": 14405040.0,
+      "pest": 42282.0,
+      "yield": 0.68,
+      "prod": 95087.0
+    },
+    "Andhra Pradesh|Alluvial, Black Soil|Whole Year": {
+      "fert": 8916546.76,
+      "pest": 17010.18,
+      "yield": 31.5952,
+      "prod": 1932764.5
+    },
+    "Andhra Pradesh|Alluvial, Red Soil|Kharif": {
+      "fert": 6635969.76,
+      "pest": 12321.12,
+      "yield": 1.9082,
+      "prod": 77599.0
+    },
+    "Andhra Pradesh|Alluvial, Red Soil|Rabi": {
+      "fert": 3394853.9,
+      "pest": 5657.37,
+      "yield": 1.7138,
+      "prod": 20307.0
+    },
+    "Andhra Pradesh|Alluvial, Red Soil|Whole Year": {
+      "fert": 248651.68,
+      "pest": 506.1,
+      "yield": 8.645,
+      "prod": 14635.5
+    },
+    "Andhra Pradesh|Black Soil|Kharif": {
+      "fert": 6488.0,
+      "pest": 14.0,
+      "yield": 0.44,
+      "prod": 6.0
+    },
+    "Andhra Pradesh|Black Soil|Rabi": {
+      "fert": 1698003.3,
+      "pest": 2784.01,
+      "yield": 0.4537,
+      "prod": 5999.5
+    },
+    "Andhra Pradesh|Black Soil, Alluvial|Kharif": {
+      "fert": 19365112.37,
+      "pest": 31445.92,
+      "yield": 1.3908,
+      "prod": 190937.0
+    },
+    "Andhra Pradesh|Black Soil, Alluvial|Rabi": {
+      "fert": 13073545.75,
+      "pest": 29645.46,
+      "yield": 1.7129,
+      "prod": 166456.0
+    },
+    "Andhra Pradesh|Black Soil, Alluvial|Whole Year": {
+      "fert": 24503013.76,
+      "pest": 43925.62,
+      "yield": 2.9705,
+      "prod": 418057.0
+    },
+    "Andhra Pradesh|Black Soil, Red Soil|Kharif": {
+      "fert": 20479941.21,
+      "pest": 41271.94,
+      "yield": 2.9703,
+      "prod": 558732.0
+    },
+    "Andhra Pradesh|Black Soil, Red Soil|Rabi": {
+      "fert": 5394647.5,
+      "pest": 10509.19,
+      "yield": 3.1764,
+      "prod": 129252.0
+    },
+    "Andhra Pradesh|Black Soil, Red Soil|Whole Year": {
+      "fert": 28420446.57,
+      "pest": 72303.03,
+      "yield": 1.6927,
+      "prod": 496115.0
+    },
+    "Andhra Pradesh|Red Soil|Kharif": {
+      "fert": 5428800.0,
+      "pest": 9484.86,
+      "yield": 1.2527,
+      "prod": 42929.0
+    },
+    "Andhra Pradesh|Red Soil|Rabi": {
+      "fert": 886085.46,
+      "pest": 1607.19,
+      "yield": 1.7689,
+      "prod": 9227.0
+    },
+    "Andhra Pradesh|Red Soil|Whole Year": {
+      "fert": 2123626.25,
+      "pest": 4225.23,
+      "yield": 0.8287,
+      "prod": 38811.5
+    },
+    "Andhra Pradesh|Red Soil, Alluvial|Kharif": {
+      "fert": 32684027.46,
+      "pest": 71829.87,
+      "yield": 0.5942,
+      "prod": 115573.0
+    },
+    "Andhra Pradesh|Red Soil, Alluvial|Rabi": {
+      "fert": 664857.8,
+      "pest": 1467.42,
+      "yield": 0.745,
+      "prod": 3174.0
+    },
+    "Andhra Pradesh|Red Soil, Black Soil|Kharif": {
+      "fert": 1416357.87,
+      "pest": 3200.34,
+      "yield": 0.3879,
+      "prod": 5334.0
+    },
+    "Andhra Pradesh|Red Soil, Black Soil|Rabi": {
+      "fert": 4912994.88,
+      "pest": 8105.46,
+      "yield": 0.445,
+      "prod": 14062.0
+    },
+    "Arunachal Pradesh|Alluvial|Kharif": {
+      "fert": 3184356.48,
+      "pest": 5277.5,
+      "yield": 1.0925,
+      "prod": 21374.0
+    },
+    "Arunachal Pradesh|Alluvial|Rabi": {
+      "fert": 453189.06,
+      "pest": 949.88,
+      "yield": 1.457,
+      "prod": 5386.5
+    },
+    "Arunachal Pradesh|Alluvial|Whole Year": {
+      "fert": 433238.0,
+      "pest": 832.23,
+      "yield": 5.5731,
+      "prod": 28568.0
+    },
+    "Assam|Alluvial|Autumn": {
+      "fert": 47238941.0,
+      "pest": 73917.12,
+      "yield": 1.1322,
+      "prod": 338015.0
+    },
+    "Assam|Alluvial|Kharif": {
+      "fert": 861446.46,
+      "pest": 1763.19,
+      "yield": 0.6359,
+      "prod": 5738.0
+    },
+    "Assam|Alluvial|Rabi": {
+      "fert": 3209924.65,
+      "pest": 5850.0,
+      "yield": 0.5704,
+      "prod": 14052.5
+    },
+    "Assam|Alluvial|Summer": {
+      "fert": 51532448.64,
+      "pest": 84756.62,
+      "yield": 1.9904,
+      "prod": 768582.0
+    },
+    "Assam|Alluvial|Whole Year": {
+      "fert": 2020859.0,
+      "pest": 3656.18,
+      "yield": 3.4056,
+      "prod": 25813.5
+    },
+    "Assam|Alluvial|Winter": {
+      "fert": 253640101.4,
+      "pest": 474216.7,
+      "yield": 1.6187,
+      "prod": 2877371.0
+    },
+    "Assam|Alluvial, Laterite|Whole Year": {
+      "fert": 2574880.46,
+      "pest": 5380.98,
+      "yield": 7.9033,
+      "prod": 132305.0
+    },
+    "Assam|Laterite|Rabi": {
+      "fert": 10419249.05,
+      "pest": 22347.27,
+      "yield": 0.8526,
+      "prod": 56115.5
+    },
+    "Assam|Laterite|Whole Year": {
+      "fert": 521418.82,
+      "pest": 1143.1,
+      "yield": 2.1311,
+      "prod": 14397.0
+    },
+    "Bihar|Alluvial|Autumn": {
+      "fert": 60925269.77,
+      "pest": 101763.1,
+      "yield": 1.6644,
+      "prod": 653616.5
+    },
+    "Bihar|Alluvial|Kharif": {
+      "fert": 799586.71,
+      "pest": 1581.89,
+      "yield": 1.0071,
+      "prod": 4895.0
+    },
+    "Bihar|Alluvial|Rabi": {
+      "fert": 8622833.46,
+      "pest": 17072.91,
+      "yield": 1.0163,
+      "prod": 67692.0
+    },
+    "Bihar|Alluvial|Summer": {
+      "fert": 18477676.11,
+      "pest": 37812.39,
+      "yield": 1.7968,
+      "prod": 199295.0
+    },
+    "Bihar|Alluvial|Whole Year": {
+      "fert": 1287432.86,
+      "pest": 1828.16,
+      "yield": 1.7883,
+      "prod": 17692.0
+    },
+    "Bihar|Alluvial|Winter": {
+      "fert": 384572258.3,
+      "pest": 687606.29,
+      "yield": 1.938,
+      "prod": 4637016.5
+    },
+    "Chhattisgarh|Red Soil|Kharif": {
+      "fert": 3406085.55,
+      "pest": 6378.84,
+      "yield": 0.3575,
+      "prod": 10503.0
+    },
+    "Chhattisgarh|Red Soil|Rabi": {
+      "fert": 703059.84,
+      "pest": 1352.26,
+      "yield": 0.3262,
+      "prod": 1536.0
+    },
+    "Chhattisgarh|Red Soil|Summer": {
+      "fert": 13004.1,
+      "pest": 24.3,
+      "yield": 1.61,
+      "prod": 50.0
+    },
+    "Chhattisgarh|Red Soil|Whole Year": {
+      "fert": 355244.86,
+      "pest": 712.53,
+      "yield": 1.2015,
+      "prod": 4239.0
+    },
+    "Delhi|Alluvial|Kharif": {
+      "fert": 202989.56,
+      "pest": 309.93,
+      "yield": 1.88,
+      "prod": 2840.0
+    },
+    "Delhi|Alluvial|Rabi": {
+      "fert": 558220.0,
+      "pest": 1202.5,
+      "yield": 3.51,
+      "prod": 8125.0
+    },
+    "Delhi|Alluvial|Whole Year": {
+      "fert": 3142.86,
+      "pest": 4.28,
+      "yield": 58.125,
+      "prod": 323.0
+    },
+    "Goa|Coastal Alluvial|Kharif": {
+      "fert": 4285359.36,
+      "pest": 9150.9,
+      "yield": 2.59,
+      "prod": 80114.0
+    },
+    "Goa|Coastal Alluvial|Rabi": {
+      "fert": 1779229.44,
+      "pest": 4213.82,
+      "yield": 2.775,
+      "prod": 42773.0
+    },
+    "Goa|Coastal Alluvial|Whole Year": {
+      "fert": 335794.76,
+      "pest": 627.48,
+      "yield": 11.1,
+      "prod": 26308.0
+    },
+    "Goa|Laterite|Kharif": {
+      "fert": 32170.95,
+      "pest": 61.6,
+      "yield": 0.995,
+      "prod": 254.0
+    },
+    "Goa|Laterite|Whole Year": {
+      "fert": 85800.24,
+      "pest": 147.37,
+      "yield": 0.3125,
+      "prod": 188.5
+    },
+    "Goa|Laterite, Coastal Alluvial|Whole Year": {
+      "fert": 5251178.2,
+      "pest": 11537.3,
+      "yield": 0.475,
+      "prod": 17411.5
+    },
+    "Gujarat|Alluvial|Rabi": {
+      "fert": 32890752.0,
+      "pest": 64632.0,
+      "yield": 1.4633,
+      "prod": 349200.0
+    },
+    "Gujarat|Alluvial|Whole Year": {
+      "fert": 7981632.0,
+      "pest": 11374.0,
+      "yield": 22.7133,
+      "prod": 1238300.0
+    },
+    "Gujarat|Alluvial, Black Soil|Kharif": {
+      "fert": 33344240.04,
+      "pest": 62769.5,
+      "yield": 0.7348,
+      "prod": 192050.0
+    },
+    "Gujarat|Alluvial, Black Soil|Rabi": {
+      "fert": 12026077.44,
+      "pest": 22474.0,
+      "yield": 1.2639,
+      "prod": 184887.0
+    },
+    "Gujarat|Alluvial, Black Soil|Summer": {
+      "fert": 4095117.0,
+      "pest": 8322.75,
+      "yield": 1.7958,
+      "prod": 59316.0
+    },
+    "Gujarat|Alluvial, Black Soil|Whole Year": {
+      "fert": 4779016.0,
+      "pest": 9073.19,
+      "yield": 54.1536,
+      "prod": 1540050.0
+    },
+    "Gujarat|Arid Soil, Alluvial|Kharif": {
+      "fert": 5632011.0,
+      "pest": 11388.0,
+      "yield": 0.6335,
+      "prod": 23800.0
+    },
+    "Gujarat|Arid Soil, Alluvial|Rabi": {
+      "fert": 1073115.0,
+      "pest": 2328.0,
+      "yield": 0.4467,
+      "prod": 3800.0
+    },
+    "Gujarat|Arid Soil, Alluvial|Summer": {
+      "fert": 25799560.0,
+      "pest": 52780.0,
+      "yield": 2.365,
+      "prod": 428600.0
+    },
+    "Gujarat|Arid Soil, Alluvial|Whole Year": {
+      "fert": 26142237.0,
+      "pest": 46936.4,
+      "yield": 0.6435,
+      "prod": 111400.0
+    },
+    "Gujarat|Black Soil, Alluvial|Kharif": {
+      "fert": 13322022.0,
+      "pest": 26308.41,
+      "yield": 1.3978,
+      "prod": 117531.0
+    },
+    "Gujarat|Black Soil, Alluvial|Rabi": {
+      "fert": 6773735.5,
+      "pest": 11988.0,
+      "yield": 1.145,
+      "prod": 52200.0
+    },
+    "Gujarat|Black Soil, Alluvial|Whole Year": {
+      "fert": 1376765.5,
+      "pest": 3280.5,
+      "yield": 0.9855,
+      "prod": 10500.0
+    },
+    "Haryana|Alluvial|Kharif": {
+      "fert": 1455650.17,
+      "pest": 2861.32,
+      "yield": 0.7382,
+      "prod": 10150.0
+    },
+    "Haryana|Alluvial|Rabi": {
+      "fert": 4455128.86,
+      "pest": 8613.78,
+      "yield": 1.2066,
+      "prod": 62100.0
+    },
+    "Haryana|Alluvial|Whole Year": {
+      "fert": 348099.84,
+      "pest": 720.63,
+      "yield": 13.9333,
+      "prod": 32575.0
+    },
+    "Haryana|Arid Soil, Alluvial|Kharif": {
+      "fert": 38803112.7,
+      "pest": 65024.5,
+      "yield": 0.8731,
+      "prod": 204437.0
+    },
+    "Haryana|Arid Soil, Alluvial|Whole Year": {
+      "fert": 58482502.0,
+      "pest": 120222.65,
+      "yield": 0.6469,
+      "prod": 278379.0
+    },
+    "Himachal Pradesh|Alluvial|Kharif": {
+      "fert": 105563.52,
+      "pest": 210.52,
+      "yield": 0.652,
+      "prod": 861.0
+    },
+    "Himachal Pradesh|Alluvial|Rabi": {
+      "fert": 478686.0,
+      "pest": 792.99,
+      "yield": 0.8489,
+      "prod": 4542.0
+    },
+    "Himachal Pradesh|Alluvial|Whole Year": {
+      "fert": 249311.5,
+      "pest": 471.61,
+      "yield": 4.809,
+      "prod": 6624.5
+    },
+    "Jammu and Kashmir|Alluvial|Kharif": {
+      "fert": 104540.16,
+      "pest": 186.66,
+      "yield": 0.6029,
+      "prod": 557.0
+    },
+    "Jammu and Kashmir|Alluvial|Rabi": {
+      "fert": 66032.82,
+      "pest": 115.88,
+      "yield": 0.7235,
+      "prod": 452.0
+    },
+    "Jammu and Kashmir|Alluvial|Whole Year": {
+      "fert": 15176.59,
+      "pest": 36.96,
+      "yield": 1.915,
+      "prod": 436.0
+    },
+    "Jharkhand|Red Soil|Autumn": {
+      "fert": 10076629.82,
+      "pest": 17275.16,
+      "yield": 0.9387,
+      "prod": 88040.0
+    },
+    "Jharkhand|Red Soil|Kharif": {
+      "fert": 2846479.38,
+      "pest": 6224.51,
+      "yield": 0.7481,
+      "prod": 13192.0
+    },
+    "Jharkhand|Red Soil|Rabi": {
+      "fert": 2250501.58,
+      "pest": 3151.2,
+      "yield": 1.5663,
+      "prod": 24470.5
+    },
+    "Jharkhand|Red Soil|Whole Year": {
+      "fert": 110135.87,
+      "pest": 153.34,
+      "yield": 35.8186,
+      "prod": 26575.5
+    },
+    "Jharkhand|Red Soil|Winter": {
+      "fert": 3578066.05,
+      "pest": 7340.56,
+      "yield": 4.2752,
+      "prod": 176524.0
+    },
+    "Karnataka|Black Soil|Kharif": {
+      "fert": 40736200.61,
+      "pest": 91649.25,
+      "yield": 1.0656,
+      "prod": 264624.0
+    },
+    "Karnataka|Black Soil|Rabi": {
+      "fert": 9183410.82,
+      "pest": 15005.55,
+      "yield": 0.7146,
+      "prod": 49826.0
+    },
+    "Karnataka|Black Soil|Summer": {
+      "fert": 282553.39,
+      "pest": 553.52,
+      "yield": 2.4376,
+      "prod": 4576.0
+    },
+    "Karnataka|Black Soil|Whole Year": {
+      "fert": 732042.36,
+      "pest": 1402.1,
+      "yield": 1.3856,
+      "prod": 5473.0
+    },
+    "Karnataka|Black Soil, Red Soil|Kharif": {
+      "fert": 18333150.86,
+      "pest": 39478.15,
+      "yield": 0.569,
+      "prod": 104115.5
+    },
+    "Karnataka|Black Soil, Red Soil|Rabi": {
+      "fert": 42059929.6,
+      "pest": 85699.74,
+      "yield": 0.5965,
+      "prod": 171096.0
+    },
+    "Karnataka|Black Soil, Red Soil|Summer": {
+      "fert": 892768.27,
+      "pest": 1790.33,
+      "yield": 1.5428,
+      "prod": 14267.5
+    },
+    "Karnataka|Black Soil, Red Soil|Whole Year": {
+      "fert": 11601765.12,
+      "pest": 20587.5,
+      "yield": 1.0493,
+      "prod": 104577.0
+    },
+    "Karnataka|Laterite|Kharif": {
+      "fert": 364025.25,
+      "pest": 1185.75,
+      "yield": 0.4375,
+      "prod": 924.0
+    },
+    "Karnataka|Laterite|Whole Year": {
+      "fert": 2526353.77,
+      "pest": 4946.34,
+      "yield": 0.2082,
+      "prod": 4070.0
+    },
+    "Karnataka|Laterite, Red Soil|Whole Year": {
+      "fert": 9687043.6,
+      "pest": 17214.39,
+      "yield": 8.2219,
+      "prod": 48062.0
+    },
+    "Karnataka|Red Soil|Kharif": {
+      "fert": 6533803.08,
+      "pest": 12675.67,
+      "yield": 0.8056,
+      "prod": 131128.5
+    },
+    "Karnataka|Red Soil|Rabi": {
+      "fert": 290813.7,
+      "pest": 459.31,
+      "yield": 8.1679,
+      "prod": 12403.0
+    },
+    "Karnataka|Red Soil|Summer": {
+      "fert": 139258.8,
+      "pest": 249.39,
+      "yield": 3.1284,
+      "prod": 4437.0
+    },
+    "Karnataka|Red Soil|Whole Year": {
+      "fert": 451531.25,
+      "pest": 1051.08,
+      "yield": 10.1788,
+      "prod": 36908.0
+    },
+    "Karnataka|Red Soil, Black Soil|Kharif": {
+      "fert": 27726837.68,
+      "pest": 59996.74,
+      "yield": 0.6491,
+      "prod": 111745.5
+    },
+    "Karnataka|Red Soil, Black Soil|Rabi": {
+      "fert": 3342602.22,
+      "pest": 5914.26,
+      "yield": 1.7679,
+      "prod": 83241.5
+    },
+    "Karnataka|Red Soil, Black Soil|Summer": {
+      "fert": 3397348.54,
+      "pest": 5842.66,
+      "yield": 2.8523,
+      "prod": 73508.0
+    },
+    "Karnataka|Red Soil, Black Soil|Whole Year": {
+      "fert": 2360076.18,
+      "pest": 3919.02,
+      "yield": 4.7854,
+      "prod": 83354.5
+    },
+    "Karnataka|Red Soil, Laterite|Kharif": {
+      "fert": 15996627.63,
+      "pest": 39159.12,
+      "yield": 1.1278,
+      "prod": 124539.5
+    },
+    "Karnataka|Red Soil, Laterite|Rabi": {
+      "fert": 10350818.5,
+      "pest": 17623.63,
+      "yield": 0.6376,
+      "prod": 54466.5
+    },
+    "Karnataka|Red Soil, Laterite|Summer": {
+      "fert": 1056510.88,
+      "pest": 2082.0,
+      "yield": 1.8478,
+      "prod": 14363.0
+    },
+    "Karnataka|Red Soil, Laterite|Whole Year": {
+      "fert": 3538236.0,
+      "pest": 7622.29,
+      "yield": 25.6405,
+      "prod": 524048.0
+    },
+    "Kerala|Coastal Alluvial|Autumn": {
+      "fert": 10677069.18,
+      "pest": 20897.44,
+      "yield": 2.2165,
+      "prod": 181451.5
+    },
+    "Kerala|Coastal Alluvial|Summer": {
+      "fert": 6645695.92,
+      "pest": 13510.31,
+      "yield": 2.4632,
+      "prod": 137471.0
+    },
+    "Kerala|Coastal Alluvial|Whole Year": {
+      "fert": 7952879.95,
+      "pest": 13667.22,
+      "yield": 8.2221,
+      "prod": 469568.5
+    },
+    "Kerala|Coastal Alluvial|Winter": {
+      "fert": 14950109.78,
+      "pest": 30713.11,
+      "yield": 2.2568,
+      "prod": 269479.0
+    },
+    "Kerala|Laterite|Kharif": {
+      "fert": 103322.35,
+      "pest": 262.67,
+      "yield": 0.81,
+      "prod": 820.0
+    },
+    "Kerala|Laterite|Whole Year": {
+      "fert": 6273522.15,
+      "pest": 13003.45,
+      "yield": 1.1975,
+      "prod": 35661.0
+    },
+    "Kerala|Laterite, Coastal Alluvial|Whole Year": {
+      "fert": 9099046.81,
+      "pest": 22297.08,
+      "yield": 0.6479,
+      "prod": 71310.5
+    },
+    "Madhya Pradesh|Black Soil|Kharif": {
+      "fert": 253554370.65,
+      "pest": 357966.59,
+      "yield": 0.946,
+      "prod": 1945103.0
+    },
+    "Madhya Pradesh|Black Soil|Rabi": {
+      "fert": 14869865.28,
+      "pest": 27483.72,
+      "yield": 0.6415,
+      "prod": 49138.5
+    },
+    "Madhya Pradesh|Black Soil|Whole Year": {
+      "fert": 9225251.07,
+      "pest": 14475.24,
+      "yield": 3.0033,
+      "prod": 224352.0
+    },
+    "Madhya Pradesh|Black Soil, Red Soil|Kharif": {
+      "fert": 60382328.83,
+      "pest": 100116.0,
+      "yield": 0.535,
+      "prod": 308462.5
+    },
+    "Madhya Pradesh|Black Soil, Red Soil|Rabi": {
+      "fert": 895831.23,
+      "pest": 2048.48,
+      "yield": 0.9765,
+      "prod": 4975.0
+    },
+    "Madhya Pradesh|Black Soil, Red Soil|Summer": {
+      "fert": 5515123.2,
+      "pest": 11983.93,
+      "yield": 0.6966,
+      "prod": 40419.0
+    },
+    "Madhya Pradesh|Black Soil, Red Soil|Whole Year": {
+      "fert": 6643857.79,
+      "pest": 11640.0,
+      "yield": 1.8999,
+      "prod": 357080.5
+    },
+    "Madhya Pradesh|Red Soil|Kharif": {
+      "fert": 19926077.71,
+      "pest": 41972.13,
+      "yield": 0.574,
+      "prod": 87813.0
+    },
+    "Madhya Pradesh|Red Soil|Rabi": {
+      "fert": 28970606.4,
+      "pest": 45868.83,
+      "yield": 0.5007,
+      "prod": 83842.0
+    },
+    "Madhya Pradesh|Red Soil|Whole Year": {
+      "fert": 2437181.44,
+      "pest": 4173.14,
+      "yield": 11.0574,
+      "prod": 86588.0
+    },
+    "Madhya Pradesh|Red Soil, Black Soil|Kharif": {
+      "fert": 23874885.89,
+      "pest": 50182.5,
+      "yield": 0.5625,
+      "prod": 156422.5
+    },
+    "Madhya Pradesh|Red Soil, Black Soil|Rabi": {
+      "fert": 487084.99,
+      "pest": 831.25,
+      "yield": 0.3097,
+      "prod": 678.5
+    },
+    "Madhya Pradesh|Red Soil, Black Soil|Summer": {
+      "fert": 3606101.2,
+      "pest": 7768.15,
+      "yield": 1.2906,
+      "prod": 94770.0
+    },
+    "Madhya Pradesh|Red Soil, Black Soil|Whole Year": {
+      "fert": 6856416.33,
+      "pest": 8508.58,
+      "yield": 1.0328,
+      "prod": 196591.0
+    },
+    "Maharashtra|Black Soil|Autumn": {
+      "fert": 1998.57,
+      "pest": 6.51,
+      "yield": 989.87,
+      "prod": 19695.0
+    },
+    "Maharashtra|Black Soil|Kharif": {
+      "fert": 56349580.0,
+      "pest": 105728.0,
+      "yield": 0.6015,
+      "prod": 269600.0
+    },
+    "Maharashtra|Black Soil|Rabi": {
+      "fert": 18740653.0,
+      "pest": 36518.0,
+      "yield": 0.5804,
+      "prod": 97400.0
+    },
+    "Maharashtra|Black Soil|Summer": {
+      "fert": 2849603.5,
+      "pest": 5860.62,
+      "yield": 1.3504,
+      "prod": 36350.0
+    },
+    "Maharashtra|Black Soil|Whole Year": {
+      "fert": 60043944.0,
+      "pest": 143275.0,
+      "yield": 66.2992,
+      "prod": 49568700.0
+    },
+    "Manipur|Alluvial|Autumn": {
+      "fert": 35568.0,
+      "pest": 104.4,
+      "yield": 2.0,
+      "prod": 430.0
+    },
+    "Manipur|Alluvial|Kharif": {
+      "fert": 241760.21,
+      "pest": 486.2,
+      "yield": 1.1178,
+      "prod": 1717.0
+    },
+    "Manipur|Alluvial|Rabi": {
+      "fert": 355297.5,
+      "pest": 744.0,
+      "yield": 0.9167,
+      "prod": 5370.0
+    },
+    "Manipur|Alluvial|Summer": {
+      "fert": 13832.0,
+      "pest": 40.6,
+      "yield": 2.125,
+      "prod": 360.0
+    },
+    "Manipur|Alluvial|Whole Year": {
+      "fert": 412712.3,
+      "pest": 878.75,
+      "yield": 8.2933,
+      "prod": 20151.5
+    },
+    "Manipur|Alluvial|Winter": {
+      "fert": 26182.0,
+      "pest": 76.85,
+      "yield": 1.4275,
+      "prod": 340.0
+    },
+    "Meghalaya|Forest Soil, Laterite|Rabi": {
+      "fert": 159564.04,
+      "pest": 358.58,
+      "yield": 0.7577,
+      "prod": 763.5
+    },
+    "Meghalaya|Forest Soil, Laterite|Whole Year": {
+      "fert": 143260.0,
+      "pest": 261.09,
+      "yield": 0.6818,
+      "prod": 578.0
+    },
+    "Meghalaya|Laterite|Kharif": {
+      "fert": 898844.48,
+      "pest": 2054.33,
+      "yield": 6.9336,
+      "prod": 46160.5
+    },
+    "Meghalaya|Laterite|Rabi": {
+      "fert": 1798498.96,
+      "pest": 3975.18,
+      "yield": 1.396,
+      "prod": 18503.0
+    },
+    "Meghalaya|Laterite|Whole Year": {
+      "fert": 1102710.25,
+      "pest": 2387.7,
+      "yield": 1.3564,
+      "prod": 18759.0
+    },
+    "Nagaland|Forest Soil|Kharif": {
+      "fert": 114432.0,
+      "pest": 72.0,
+      "yield": 0.4825,
+      "prod": 150.0
+    },
+    "Odisha|Alluvial|Autumn": {
+      "fert": 305725.93,
+      "pest": 530.68,
+      "yield": 4.252,
+      "prod": 22268.0
+    },
+    "Odisha|Alluvial|Kharif": {
+      "fert": 1416900.1,
+      "pest": 3675.65,
+      "yield": 4.3786,
+      "prod": 63060.0
+    },
+    "Odisha|Alluvial|Rabi": {
+      "fert": 1569684.98,
+      "pest": 3722.12,
+      "yield": 0.3975,
+      "prod": 6770.0
+    },
+    "Odisha|Alluvial|Summer": {
+      "fert": 244746.72,
+      "pest": 474.03,
+      "yield": 1.3836,
+      "prod": 2396.0
+    },
+    "Odisha|Alluvial|Whole Year": {
+      "fert": 1012969.0,
+      "pest": 2340.0,
+      "yield": 3.158,
+      "prod": 33830.0
+    },
+    "Odisha|Alluvial|Winter": {
+      "fert": 1879274.8,
+      "pest": 3335.42,
+      "yield": 0.1972,
+      "prod": 2736.0
+    },
+    "Odisha|Alluvial, Red Soil|Autumn": {
+      "fert": 4142790.24,
+      "pest": 7971.58,
+      "yield": 0.3373,
+      "prod": 7834.5
+    },
+    "Odisha|Alluvial, Red Soil|Kharif": {
+      "fert": 2822070.4,
+      "pest": 6732.9,
+      "yield": 0.581,
+      "prod": 25570.0
+    },
+    "Odisha|Alluvial, Red Soil|Rabi": {
+      "fert": 2736136.8,
+      "pest": 6725.0,
+      "yield": 0.6147,
+      "prod": 19180.0
+    },
+    "Odisha|Alluvial, Red Soil|Summer": {
+      "fert": 1277349.71,
+      "pest": 2043.47,
+      "yield": 0.4042,
+      "prod": 6742.0
+    },
+    "Odisha|Alluvial, Red Soil|Whole Year": {
+      "fert": 1787369.6,
+      "pest": 4361.5,
+      "yield": 7.7977,
+      "prod": 78049.0
+    },
+    "Odisha|Alluvial, Red Soil|Winter": {
+      "fert": 3520376.05,
+      "pest": 5852.35,
+      "yield": 1.5266,
+      "prod": 28332.5
+    },
+    "Odisha|Red Soil|Kharif": {
+      "fert": 11762312.1,
+      "pest": 29944.2,
+      "yield": 0.2831,
+      "prod": 26960.0
+    },
+    "Odisha|Red Soil|Rabi": {
+      "fert": 2453394.5,
+      "pest": 6244.05,
+      "yield": 0.3729,
+      "prod": 7940.0
+    },
+    "Odisha|Red Soil|Winter": {
+      "fert": 2888709.12,
+      "pest": 6645.45,
+      "yield": 0.2644,
+      "prod": 5195.0
+    },
+    "Odisha|Red Soil, Alluvial|Autumn": {
+      "fert": 3491022.89,
+      "pest": 6771.27,
+      "yield": 0.8404,
+      "prod": 26412.0
+    },
+    "Odisha|Red Soil, Alluvial|Kharif": {
+      "fert": 4453214.8,
+      "pest": 11329.2,
+      "yield": 0.6397,
+      "prod": 20120.0
+    },
+    "Odisha|Red Soil, Alluvial|Rabi": {
+      "fert": 753613.04,
+      "pest": 1639.2,
+      "yield": 0.6167,
+      "prod": 3510.0
+    },
+    "Odisha|Red Soil, Alluvial|Summer": {
+      "fert": 5418607.59,
+      "pest": 9197.01,
+      "yield": 1.2521,
+      "prod": 51336.0
+    },
+    "Odisha|Red Soil, Alluvial|Whole Year": {
+      "fert": 7152163.9,
+      "pest": 18109.0,
+      "yield": 0.838,
+      "prod": 62910.0
+    },
+    "Odisha|Red Soil, Alluvial|Winter": {
+      "fert": 358492.8,
+      "pest": 690.46,
+      "yield": 1.1267,
+      "prod": 2831.0
+    },
+    "Odisha|Red Soil, Laterite|Autumn": {
+      "fert": 2900556.16,
+      "pest": 5012.31,
+      "yield": 0.5814,
+      "prod": 13296.0
+    },
+    "Odisha|Red Soil, Laterite|Kharif": {
+      "fert": 7788638.06,
+      "pest": 19828.12,
+      "yield": 0.3877,
+      "prod": 35504.0
+    },
+    "Odisha|Red Soil, Laterite|Rabi": {
+      "fert": 15766672.8,
+      "pest": 40111.2,
+      "yield": 0.5573,
+      "prod": 51885.0
+    },
+    "Odisha|Red Soil, Laterite|Summer": {
+      "fert": 30682.47,
+      "pest": 48.93,
+      "yield": 0.5263,
+      "prod": 88.5
+    },
+    "Odisha|Red Soil, Laterite|Winter": {
+      "fert": 5691792.75,
+      "pest": 11346.37,
+      "yield": 0.4102,
+      "prod": 20994.5
+    },
+    "Puducherry|Alluvial|Kharif": {
+      "fert": 973.2,
+      "pest": 2.1,
+      "yield": 1.795,
+      "prod": 16.0
+    },
+    "Puducherry|Alluvial|Rabi": {
+      "fert": 2803.08,
+      "pest": 4.0,
+      "yield": 1.0,
+      "prod": 24.0
+    },
+    "Puducherry|Alluvial|Summer": {
+      "fert": 4816.41,
+      "pest": 6.78,
+      "yield": 1.0,
+      "prod": 52.5
+    },
+    "Puducherry|Alluvial|Whole Year": {
+      "fert": 1167.43,
+      "pest": 2.94,
+      "yield": 3.305,
+      "prod": 36.0
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Autumn": {
+      "fert": 658524.37,
+      "pest": 1216.42,
+      "yield": 2.665,
+      "prod": 16267.5
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Kharif": {
+      "fert": 543322.24,
+      "pest": 890.84,
+      "yield": 3.2283,
+      "prod": 12170.5
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Rabi": {
+      "fert": 1467585.6,
+      "pest": 2806.65,
+      "yield": 3.27,
+      "prod": 25378.0
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Summer": {
+      "fert": 619909.8,
+      "pest": 1160.33,
+      "yield": 2.55,
+      "prod": 13942.0
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Whole Year": {
+      "fert": 27714.4,
+      "pest": 66.36,
+      "yield": 26.25,
+      "prod": 8890.0
+    },
+    "Puducherry|Alluvial, Coastal Alluvial|Winter": {
+      "fert": 1442679.92,
+      "pest": 2657.13,
+      "yield": 2.8467,
+      "prod": 26784.0
+    },
+    "Puducherry|Coastal Alluvial|Kharif": {
+      "fert": 15645.61,
+      "pest": 19.78,
+      "yield": 0.9233,
+      "prod": 77.5
+    },
+    "Puducherry|Coastal Alluvial|Whole Year": {
+      "fert": 17419.28,
+      "pest": 45.78,
+      "yield": 1.2,
+      "prod": 134.0
+    },
+    "Punjab|Alluvial|Kharif": {
+      "fert": 953466.5,
+      "pest": 1935.0,
+      "yield": 0.9943,
+      "prod": 5850.0
+    },
+    "Punjab|Alluvial|Rabi": {
+      "fert": 1064912.0,
+      "pest": 2294.0,
+      "yield": 1.24,
+      "prod": 11000.0
+    },
+    "Punjab|Alluvial|Whole Year": {
+      "fert": 12082980.0,
+      "pest": 29340.0,
+      "yield": 61.8193,
+      "prod": 6368500.0
+    },
+    "Tamil Nadu|Alluvial|Kharif": {
+      "fert": 13154.78,
+      "pest": 34.84,
+      "yield": 1.2063,
+      "prod": 594.0
+    },
+    "Tamil Nadu|Alluvial|Rabi": {
+      "fert": 52426.47,
+      "pest": 110.92,
+      "yield": 0.198,
+      "prod": 88.5
+    },
+    "Tamil Nadu|Alluvial|Whole Year": {
+      "fert": 42378.54,
+      "pest": 60.11,
+      "yield": 0.2323,
+      "prod": 73.5
+    },
+    "Tamil Nadu|Alluvial, Black Soil|Kharif": {
+      "fert": 18639386.96,
+      "pest": 45244.08,
+      "yield": 0.5178,
+      "prod": 75920.0
+    },
+    "Tamil Nadu|Alluvial, Black Soil|Rabi": {
+      "fert": 951321.86,
+      "pest": 2117.7,
+      "yield": 0.5933,
+      "prod": 5037.0
+    },
+    "Tamil Nadu|Alluvial, Black Soil|Whole Year": {
+      "fert": 7152100.41,
+      "pest": 17087.85,
+      "yield": 5.7617,
+      "prod": 81481.5
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Autumn": {
+      "fert": 37038547.2,
+      "pest": 89396.9,
+      "yield": 4.0772,
+      "prod": 906616.0
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Kharif": {
+      "fert": 9658233.4,
+      "pest": 20497.68,
+      "yield": 1.7588,
+      "prod": 81359.0
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Rabi": {
+      "fert": 3183823.8,
+      "pest": 6695.19,
+      "yield": 2.1309,
+      "prod": 41146.5
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Summer": {
+      "fert": 43496263.68,
+      "pest": 104983.36,
+      "yield": 4.095,
+      "prod": 1234550.0
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Whole Year": {
+      "fert": 2223987.64,
+      "pest": 4324.5,
+      "yield": 8.7681,
+      "prod": 70103.0
+    },
+    "Tamil Nadu|Alluvial, Red Soil|Winter": {
+      "fert": 207401694.7,
+      "pest": 500588.44,
+      "yield": 3.8184,
+      "prod": 4497284.0
+    },
+    "Tamil Nadu|Black Soil, Alluvial|Kharif": {
+      "fert": 16686254.27,
+      "pest": 33265.24,
+      "yield": 1.329,
+      "prod": 177057.0
+    },
+    "Tamil Nadu|Black Soil, Alluvial|Rabi": {
+      "fert": 7292424.72,
+      "pest": 16469.58,
+      "yield": 1.4448,
+      "prod": 82752.0
+    },
+    "Tamil Nadu|Black Soil, Alluvial|Whole Year": {
+      "fert": 807209.54,
+      "pest": 1741.24,
+      "yield": 1.4867,
+      "prod": 10055.0
+    },
+    "Tamil Nadu|Black Soil, Red Soil|Whole Year": {
+      "fert": 7257696.6,
+      "pest": 15693.65,
+      "yield": 0.6926,
+      "prod": 31830.0
+    },
+    "Tamil Nadu|Red Soil|Kharif": {
+      "fert": 11627165.71,
+      "pest": 23626.12,
+      "yield": 2.2122,
+      "prod": 186013.0
+    },
+    "Tamil Nadu|Red Soil|Rabi": {
+      "fert": 3552386.2,
+      "pest": 7658.88,
+      "yield": 3.6733,
+      "prod": 81025.5
+    },
+    "Tamil Nadu|Red Soil|Whole Year": {
+      "fert": 12024942.0,
+      "pest": 22343.56,
+      "yield": 1.8524,
+      "prod": 41618.0
+    },
+    "Tamil Nadu|Red Soil, Alluvial|Kharif": {
+      "fert": 5709001.22,
+      "pest": 10905.56,
+      "yield": 0.9223,
+      "prod": 35079.0
+    },
+    "Tamil Nadu|Red Soil, Alluvial|Rabi": {
+      "fert": 15452206.64,
+      "pest": 31667.03,
+      "yield": 3.0965,
+      "prod": 345655.5
+    },
+    "Tamil Nadu|Red Soil, Alluvial|Whole Year": {
+      "fert": 4175253.38,
+      "pest": 7578.51,
+      "yield": 0.7557,
+      "prod": 21205.5
+    },
+    "Tamil Nadu|Red Soil, Black Soil|Kharif": {
+      "fert": 4421384.96,
+      "pest": 7977.01,
+      "yield": 0.4352,
+      "prod": 14418.5
+    },
+    "Tamil Nadu|Red Soil, Black Soil|Rabi": {
+      "fert": 10836894.49,
+      "pest": 21255.63,
+      "yield": 0.7157,
+      "prod": 48299.0
+    },
+    "Tamil Nadu|Red Soil, Black Soil|Whole Year": {
+      "fert": 7105145.85,
+      "pest": 8029.27,
+      "yield": 0.4592,
+      "prod": 21816.0
+    },
+    "Telangana|Black Soil|Kharif": {
+      "fert": 37475615.07,
+      "pest": 80077.64,
+      "yield": 1.592,
+      "prod": 316809.5
+    },
+    "Telangana|Black Soil|Rabi": {
+      "fert": 343001.12,
+      "pest": 739.64,
+      "yield": 1.1312,
+      "prod": 1646.5
+    },
+    "Telangana|Black Soil, Red Soil|Kharif": {
+      "fert": 2528822.48,
+      "pest": 5447.51,
+      "yield": 2.2556,
+      "prod": 32485.0
+    },
+    "Telangana|Black Soil, Red Soil|Rabi": {
+      "fert": 1459788.24,
+      "pest": 3144.63,
+      "yield": 1.5207,
+      "prod": 12509.0
+    },
+    "Telangana|Black Soil, Red Soil|Whole Year": {
+      "fert": 219913.78,
+      "pest": 410.94,
+      "yield": 0.7014,
+      "prod": 978.0
+    },
+    "Telangana|Red Soil|Kharif": {
+      "fert": 180548.16,
+      "pest": 394.68,
+      "yield": 1.0943,
+      "prod": 998.0
+    },
+    "Telangana|Red Soil|Rabi": {
+      "fert": 44069.84,
+      "pest": 100.27,
+      "yield": 1.6989,
+      "prod": 1012.0
+    },
+    "Telangana|Red Soil|Whole Year": {
+      "fert": 261599.14,
+      "pest": 488.83,
+      "yield": 11.14,
+      "prod": 24076.5
+    },
+    "Telangana|Red Soil, Black Soil|Kharif": {
+      "fert": 4087790.5,
+      "pest": 9335.9,
+      "yield": 0.9856,
+      "prod": 53176.0
+    },
+    "Telangana|Red Soil, Black Soil|Rabi": {
+      "fert": 1275989.4,
+      "pest": 2789.32,
+      "yield": 1.005,
+      "prod": 8618.5
+    },
+    "Tripura|Alluvial|Kharif": {
+      "fert": 106704.84,
+      "pest": 210.12,
+      "yield": 7.6013,
+      "prod": 3902.0
+    },
+    "Tripura|Alluvial|Rabi": {
+      "fert": 103102.45,
+      "pest": 180.96,
+      "yield": 0.8013,
+      "prod": 1235.0
+    },
+    "Tripura|Alluvial, Red Soil|Autumn": {
+      "fert": 5862272.8,
+      "pest": 13007.28,
+      "yield": 2.595,
+      "prod": 97965.5
+    },
+    "Tripura|Alluvial, Red Soil|Kharif": {
+      "fert": 307579.05,
+      "pest": 591.79,
+      "yield": 0.6887,
+      "prod": 1405.0
+    },
+    "Tripura|Alluvial, Red Soil|Rabi": {
+      "fert": 83915.35,
+      "pest": 162.31,
+      "yield": 0.7412,
+      "prod": 458.0
+    },
+    "Tripura|Alluvial, Red Soil|Summer": {
+      "fert": 11370946.56,
+      "pest": 25156.95,
+      "yield": 3.13,
+      "prod": 231509.0
+    },
+    "Tripura|Alluvial, Red Soil|Whole Year": {
+      "fert": 135720.0,
+      "pest": 279.0,
+      "yield": 49.0375,
+      "prod": 45437.0
+    },
+    "Tripura|Alluvial, Red Soil|Winter": {
+      "fert": 23663513.04,
+      "pest": 53543.32,
+      "yield": 3.0494,
+      "prod": 459651.5
+    },
+    "Tripura|Red Soil, Alluvial|Kharif": {
+      "fert": 138202.6,
+      "pest": 216.57,
+      "yield": 0.8094,
+      "prod": 762.5
+    },
+    "Tripura|Red Soil, Alluvial|Rabi": {
+      "fert": 54317.97,
+      "pest": 105.85,
+      "yield": 1.1575,
+      "prod": 441.0
+    },
+    "Uttar Pradesh|Alluvial|Kharif": {
+      "fert": 14143800.51,
+      "pest": 29637.1,
+      "yield": 0.9208,
+      "prod": 91251.5
+    },
+    "Uttar Pradesh|Alluvial|Rabi": {
+      "fert": 26050201.25,
+      "pest": 52046.28,
+      "yield": 1.4466,
+      "prod": 354267.0
+    },
+    "Uttar Pradesh|Alluvial|Summer": {
+      "fert": 2261003.5,
+      "pest": 4098.32,
+      "yield": 1.8507,
+      "prod": 32412.0
+    },
+    "Uttar Pradesh|Alluvial|Whole Year": {
+      "fert": 2314548.32,
+      "pest": 5140.72,
+      "yield": 6.3691,
+      "prod": 134679.0
+    },
+    "Uttarakhand|Alluvial|Kharif": {
+      "fert": 522674.87,
+      "pest": 860.11,
+      "yield": 0.9053,
+      "prod": 2113.0
+    },
+    "Uttarakhand|Alluvial|Rabi": {
+      "fert": 502928.64,
+      "pest": 935.68,
+      "yield": 0.74,
+      "prod": 4095.0
+    },
+    "Uttarakhand|Alluvial|Summer": {
+      "fert": 12375.24,
+      "pest": 23.27,
+      "yield": 1.2567,
+      "prod": 101.5
+    },
+    "Uttarakhand|Alluvial|Whole Year": {
+      "fert": 271066.21,
+      "pest": 483.88,
+      "yield": 5.8056,
+      "prod": 16624.0
+    },
+    "West Bengal|Alluvial|Kharif": {
+      "fert": 777808.72,
+      "pest": 910.86,
+      "yield": 5.295,
+      "prod": 33728.0
+    },
+    "West Bengal|Alluvial|Rabi": {
+      "fert": 6649259.2,
+      "pest": 13040.06,
+      "yield": 0.8703,
+      "prod": 40995.5
+    },
+    "West Bengal|Alluvial|Whole Year": {
+      "fert": 1568972.62,
+      "pest": 5110.66,
+      "yield": 0.7183,
+      "prod": 5034.0
+    },
+    "West Bengal|Alluvial, Red Soil|Autumn": {
+      "fert": 6585102.95,
+      "pest": 13784.62,
+      "yield": 1.9786,
+      "prod": 119753.0
+    },
+    "West Bengal|Alluvial, Red Soil|Kharif": {
+      "fert": 178155.45,
+      "pest": 385.64,
+      "yield": 0.61,
+      "prod": 960.0
+    },
+    "West Bengal|Alluvial, Red Soil|Rabi": {
+      "fert": 1592252.21,
+      "pest": 3395.86,
+      "yield": 0.807,
+      "prod": 10963.0
+    },
+    "West Bengal|Alluvial, Red Soil|Summer": {
+      "fert": 9319592.25,
+      "pest": 21284.55,
+      "yield": 2.7888,
+      "prod": 165983.0
+    },
+    "West Bengal|Alluvial, Red Soil|Whole Year": {
+      "fert": 2377200.21,
+      "pest": 4865.0,
+      "yield": 1.8661,
+      "prod": 92276.0
+    },
+    "West Bengal|Alluvial, Red Soil|Winter": {
+      "fert": 392231838.8,
+      "pest": 742292.69,
+      "yield": 2.2285,
+      "prod": 8446316.5
+    },
+    "West Bengal|Laterite|Whole Year": {
+      "fert": 284259.26,
+      "pest": 704.13,
+      "yield": 0.24,
+      "prod": 704.0
+    },
+    "West Bengal|Laterite, Red Soil|Whole Year": {
+      "fert": 907250.68,
+      "pest": 2199.84,
+      "yield": 1.8618,
+      "prod": 16568.0
+    },
+    "West Bengal|Red Soil|Kharif": {
+      "fert": 631572.9,
+      "pest": 1202.59,
+      "yield": 0.5437,
+      "prod": 3098.0
+    },
+    "West Bengal|Red Soil|Rabi": {
+      "fert": 4835406877.0,
+      "pest": 15750511.0,
+      "yield": 0.6989,
+      "prod": 38657300.0
+    },
+    "West Bengal|Red Soil|Whole Year": {
+      "fert": 619747.04,
+      "pest": 2018.72,
+      "yield": 0.4037,
+      "prod": 3522.0
+    },
+    "West Bengal|Red Soil, Alluvial|Autumn": {
+      "fert": 296114.24,
+      "pest": 587.45,
+      "yield": 0.9689,
+      "prod": 1746.0
+    },
+    "West Bengal|Red Soil, Alluvial|Kharif": {
+      "fert": 192176.24,
+      "pest": 339.3,
+      "yield": 0.7496,
+      "prod": 1223.0
+    },
+    "West Bengal|Red Soil, Alluvial|Rabi": {
+      "fert": 220110.0,
+      "pest": 444.54,
+      "yield": 1.265,
+      "prod": 2052.0
+    },
+    "West Bengal|Red Soil, Alluvial|Summer": {
+      "fert": 7937188.93,
+      "pest": 13152.83,
+      "yield": 1.7997,
+      "prod": 117500.5
+    },
+    "West Bengal|Red Soil, Alluvial|Whole Year": {
+      "fert": 6011190.65,
+      "pest": 10581.38,
+      "yield": 1.0469,
+      "prod": 58148.0
+    },
+    "West Bengal|Red Soil, Laterite|Autumn": {
+      "fert": 1520899.88,
+      "pest": 2794.64,
+      "yield": 0.752,
+      "prod": 11079.0
+    },
+    "West Bengal|Red Soil, Laterite|Kharif": {
+      "fert": 1279654.39,
+      "pest": 2650.41,
+      "yield": 0.76,
+      "prod": 14974.0
+    },
+    "West Bengal|Red Soil, Laterite|Rabi": {
+      "fert": 318451.33,
+      "pest": 649.9,
+      "yield": 0.5434,
+      "prod": 1151.0
+    }
+  },
+  "by_state_soil": {
+    "Andhra Pradesh|Alluvial": {
+      "fert": 745525.5,
+      "pest": 1452.05,
+      "yield": 2.3771,
+      "prod": 3483.5
+    },
+    "Andhra Pradesh|Alluvial, Black Soil": {
+      "fert": 7459400.0,
+      "pest": 14130.24,
+      "yield": 0.7592,
+      "prod": 40360.0
+    },
+    "Andhra Pradesh|Alluvial, Red Soil": {
+      "fert": 4014450.0,
+      "pest": 7515.86,
+      "yield": 2.4375,
+      "prod": 31913.0
+    },
+    "Andhra Pradesh|Black Soil": {
+      "fert": 1590157.66,
+      "pest": 1150.2,
+      "yield": 0.44,
+      "prod": 5331.0
+    },
+    "Andhra Pradesh|Black Soil, Alluvial": {
+      "fert": 19146551.5,
+      "pest": 34286.67,
+      "yield": 1.5387,
+      "prod": 205741.0
+    },
+    "Andhra Pradesh|Black Soil, Red Soil": {
+      "fert": 11239577.0,
+      "pest": 17748.0,
+      "yield": 3.1009,
+      "prod": 236200.0
+    },
+    "Andhra Pradesh|Red Soil": {
+      "fert": 1547159.2,
+      "pest": 3378.44,
+      "yield": 1.4658,
+      "prod": 31200.0
+    },
+    "Andhra Pradesh|Red Soil, Alluvial": {
+      "fert": 13644380.16,
+      "pest": 24404.22,
+      "yield": 0.6969,
+      "prod": 55600.0
+    },
+    "Andhra Pradesh|Red Soil, Black Soil": {
+      "fert": 1834615.1,
+      "pest": 3735.0,
+      "yield": 0.4237,
+      "prod": 6324.0
+    },
+    "Arunachal Pradesh|Alluvial": {
+      "fert": 487425.55,
+      "pest": 1084.03,
+      "yield": 1.5169,
+      "prod": 18601.0
+    },
+    "Assam|Alluvial": {
+      "fert": 2157339.17,
+      "pest": 4110.99,
+      "yield": 0.71,
+      "prod": 19404.0
+    },
+    "Assam|Alluvial, Laterite": {
+      "fert": 2574880.46,
+      "pest": 5380.98,
+      "yield": 7.9033,
+      "prod": 132305.0
+    },
+    "Assam|Laterite": {
+      "fert": 549533.6,
+      "pest": 1185.8,
+      "yield": 1.7219,
+      "prod": 28868.0
+    },
+    "Bihar|Alluvial": {
+      "fert": 2741970.74,
+      "pest": 5486.57,
+      "yield": 1.1149,
+      "prod": 36576.5
+    },
+    "Chhattisgarh|Red Soil": {
+      "fert": 905423.88,
+      "pest": 1610.44,
+      "yield": 0.4589,
+      "prod": 5436.0
+    },
+    "Delhi|Alluvial": {
+      "fert": 21585.6,
+      "pest": 44.08,
+      "yield": 2.59,
+      "prod": 878.0
+    },
+    "Goa|Coastal Alluvial": {
+      "fert": 2149786.74,
+      "pest": 4477.31,
+      "yield": 2.795,
+      "prod": 44695.0
+    },
+    "Goa|Laterite": {
+      "fert": 52884.72,
+      "pest": 123.69,
+      "yield": 0.725,
+      "prod": 208.0
+    },
+    "Goa|Laterite, Coastal Alluvial": {
+      "fert": 5251178.2,
+      "pest": 11537.3,
+      "yield": 0.475,
+      "prod": 17411.5
+    },
+    "Gujarat|Alluvial": {
+      "fert": 20429007.48,
+      "pest": 43148.88,
+      "yield": 10.3856,
+      "prod": 587500.0
+    },
+    "Gujarat|Alluvial, Black Soil": {
+      "fert": 12491472.0,
+      "pest": 23331.51,
+      "yield": 1.5295,
+      "prod": 173200.0
+    },
+    "Gujarat|Arid Soil, Alluvial": {
+      "fert": 20697306.0,
+      "pest": 36920.0,
+      "yield": 0.7925,
+      "prod": 128500.0
+    },
+    "Gujarat|Black Soil, Alluvial": {
+      "fert": 8747445.06,
+      "pest": 17887.29,
+      "yield": 1.2939,
+      "prod": 94075.5
+    },
+    "Haryana|Alluvial": {
+      "fert": 1155920.0,
+      "pest": 2358.0,
+      "yield": 1.174,
+      "prod": 20600.0
+    },
+    "Haryana|Arid Soil, Alluvial": {
+      "fert": 42902400.0,
+      "pest": 74884.95,
+      "yield": 0.86,
+      "prod": 226700.0
+    },
+    "Himachal Pradesh|Alluvial": {
+      "fert": 232227.1,
+      "pest": 425.15,
+      "yield": 0.7581,
+      "prod": 1692.5
+    },
+    "Jammu and Kashmir|Alluvial": {
+      "fert": 75372.08,
+      "pest": 133.78,
+      "yield": 0.6756,
+      "prod": 533.0
+    },
+    "Jharkhand|Red Soil": {
+      "fert": 3036246.63,
+      "pest": 5963.02,
+      "yield": 1.2059,
+      "prod": 33905.5
+    },
+    "Karnataka|Black Soil": {
+      "fert": 9398921.77,
+      "pest": 18110.4,
+      "yield": 0.8975,
+      "prod": 59515.0
+    },
+    "Karnataka|Black Soil, Red Soil": {
+      "fert": 14048137.68,
+      "pest": 26935.49,
+      "yield": 0.7852,
+      "prod": 67531.0
+    },
+    "Karnataka|Laterite": {
+      "fert": 2496191.04,
+      "pest": 4851.25,
+      "yield": 0.2969,
+      "prod": 1992.0
+    },
+    "Karnataka|Laterite, Red Soil": {
+      "fert": 9687043.6,
+      "pest": 17214.39,
+      "yield": 8.2219,
+      "prod": 48062.0
+    },
+    "Karnataka|Red Soil": {
+      "fert": 768969.52,
+      "pest": 1210.17,
+      "yield": 5.6121,
+      "prod": 29199.0
+    },
+    "Karnataka|Red Soil, Black Soil": {
+      "fert": 7341937.1,
+      "pest": 15084.43,
+      "yield": 0.9727,
+      "prod": 88433.0
+    },
+    "Karnataka|Red Soil, Laterite": {
+      "fert": 7489240.79,
+      "pest": 14419.76,
+      "yield": 1.3954,
+      "prod": 60197.0
+    },
+    "Kerala|Coastal Alluvial": {
+      "fert": 9570565.79,
+      "pest": 18698.93,
+      "yield": 2.3779,
+      "prod": 235843.5
+    },
+    "Kerala|Laterite": {
+      "fert": 5522485.95,
+      "pest": 10730.99,
+      "yield": 0.8142,
+      "prod": 32069.0
+    },
+    "Kerala|Laterite, Coastal Alluvial": {
+      "fert": 9099046.81,
+      "pest": 22297.08,
+      "yield": 0.6479,
+      "prod": 71310.5
+    },
+    "Madhya Pradesh|Black Soil": {
+      "fert": 36821273.0,
+      "pest": 98870.88,
+      "yield": 0.9128,
+      "prod": 383607.0
+    },
+    "Madhya Pradesh|Black Soil, Red Soil": {
+      "fert": 8069976.16,
+      "pest": 14204.83,
+      "yield": 0.977,
+      "prod": 213437.5
+    },
+    "Madhya Pradesh|Red Soil": {
+      "fert": 9980973.6,
+      "pest": 18186.93,
+      "yield": 1.0781,
+      "prod": 87520.0
+    },
+    "Madhya Pradesh|Red Soil, Black Soil": {
+      "fert": 13917028.02,
+      "pest": 26182.2,
+      "yield": 0.608,
+      "prod": 126053.0
+    },
+    "Maharashtra|Black Soil": {
+      "fert": 20793946.48,
+      "pest": 39984.0,
+      "yield": 0.7132,
+      "prod": 120639.0
+    },
+    "Manipur|Alluvial": {
+      "fert": 253272.71,
+      "pest": 504.52,
+      "yield": 1.2033,
+      "prod": 3586.5
+    },
+    "Meghalaya|Forest Soil, Laterite": {
+      "fert": 147940.8,
+      "pest": 300.63,
+      "yield": 0.7109,
+      "prod": 681.0
+    },
+    "Meghalaya|Laterite": {
+      "fert": 1154230.0,
+      "pest": 2313.22,
+      "yield": 6.02,
+      "prod": 22046.0
+    },
+    "Nagaland|Forest Soil": {
+      "fert": 114432.0,
+      "pest": 72.0,
+      "yield": 0.4825,
+      "prod": 150.0
+    },
+    "Odisha|Alluvial": {
+      "fert": 897722.7,
+      "pest": 2182.97,
+      "yield": 1.3031,
+      "prod": 5040.0
+    },
+    "Odisha|Alluvial, Red Soil": {
+      "fert": 2816825.54,
+      "pest": 5847.8,
+      "yield": 0.5992,
+      "prod": 20381.0
+    },
+    "Odisha|Red Soil": {
+      "fert": 3086023.2,
+      "pest": 7772.7,
+      "yield": 0.2994,
+      "prod": 7940.0
+    },
+    "Odisha|Red Soil, Alluvial": {
+      "fert": 3397371.42,
+      "pest": 6788.19,
+      "yield": 0.8973,
+      "prod": 22020.0
+    },
+    "Odisha|Red Soil, Laterite": {
+      "fert": 3497347.8,
+      "pest": 5425.62,
+      "yield": 0.4892,
+      "prod": 12871.0
+    },
+    "Puducherry|Alluvial": {
+      "fert": 1675.84,
+      "pest": 3.2,
+      "yield": 1.435,
+      "prod": 26.0
+    },
+    "Puducherry|Alluvial, Coastal Alluvial": {
+      "fert": 628325.0,
+      "pest": 1160.33,
+      "yield": 3.05,
+      "prod": 13451.0
+    },
+    "Puducherry|Coastal Alluvial": {
+      "fert": 17419.28,
+      "pest": 19.8,
+      "yield": 1.08,
+      "prod": 78.0
+    },
+    "Punjab|Alluvial": {
+      "fert": 1195480.0,
+      "pest": 2380.0,
+      "yield": 1.0543,
+      "prod": 8000.0
+    },
+    "Tamil Nadu|Alluvial": {
+      "fert": 45972.48,
+      "pest": 106.75,
+      "yield": 0.2067,
+      "prod": 93.0
+    },
+    "Tamil Nadu|Alluvial, Black Soil": {
+      "fert": 7606702.45,
+      "pest": 18282.18,
+      "yield": 0.8715,
+      "prod": 55256.0
+    },
+    "Tamil Nadu|Alluvial, Red Soil": {
+      "fert": 4456339.2,
+      "pest": 9252.59,
+      "yield": 3.749,
+      "prod": 70103.0
+    },
+    "Tamil Nadu|Black Soil, Alluvial": {
+      "fert": 7292424.72,
+      "pest": 15941.31,
+      "yield": 1.4433,
+      "prod": 82752.0
+    },
+    "Tamil Nadu|Black Soil, Red Soil": {
+      "fert": 7257696.6,
+      "pest": 15693.65,
+      "yield": 0.6926,
+      "prod": 31830.0
+    },
+    "Tamil Nadu|Red Soil": {
+      "fert": 11278221.35,
+      "pest": 22343.56,
+      "yield": 2.1296,
+      "prod": 114423.5
+    },
+    "Tamil Nadu|Red Soil, Alluvial": {
+      "fert": 5132623.31,
+      "pest": 10700.16,
+      "yield": 1.0335,
+      "prod": 32204.5
+    },
+    "Tamil Nadu|Red Soil, Black Soil": {
+      "fert": 7279662.61,
+      "pest": 12463.42,
+      "yield": 0.4959,
+      "prod": 21534.0
+    },
+    "Telangana|Black Soil": {
+      "fert": 661551.82,
+      "pest": 1553.34,
+      "yield": 1.2471,
+      "prod": 3733.0
+    },
+    "Telangana|Black Soil, Red Soil": {
+      "fert": 1368753.77,
+      "pest": 2786.7,
+      "yield": 1.575,
+      "prod": 24272.0
+    },
+    "Telangana|Red Soil": {
+      "fert": 148623.36,
+      "pest": 325.08,
+      "yield": 1.33,
+      "prod": 998.0
+    },
+    "Telangana|Red Soil, Black Soil": {
+      "fert": 1808436.84,
+      "pest": 3858.05,
+      "yield": 0.9856,
+      "prod": 33907.0
+    },
+    "Tripura|Alluvial": {
+      "fert": 105579.54,
+      "pest": 208.31,
+      "yield": 1.4638,
+      "prod": 1599.0
+    },
+    "Tripura|Alluvial, Red Soil": {
+      "fert": 183448.96,
+      "pest": 324.15,
+      "yield": 0.77,
+      "prod": 1204.0
+    },
+    "Tripura|Red Soil, Alluvial": {
+      "fert": 83534.39,
+      "pest": 174.57,
+      "yield": 1.0075,
+      "prod": 606.0
+    },
+    "Uttar Pradesh|Alluvial": {
+      "fert": 6814853.58,
+      "pest": 14614.37,
+      "yield": 1.2363,
+      "prod": 122800.0
+    },
+    "Uttarakhand|Alluvial": {
+      "fert": 333974.34,
+      "pest": 624.48,
+      "yield": 0.9785,
+      "prod": 3386.0
+    },
+    "West Bengal|Alluvial": {
+      "fert": 1921285.48,
+      "pest": 4205.44,
+      "yield": 1.0817,
+      "prod": 39538.0
+    },
+    "West Bengal|Alluvial, Red Soil": {
+      "fert": 1817609.28,
+      "pest": 3315.87,
+      "yield": 0.8927,
+      "prod": 20457.0
+    },
+    "West Bengal|Laterite": {
+      "fert": 284259.26,
+      "pest": 704.13,
+      "yield": 0.24,
+      "prod": 704.0
+    },
+    "West Bengal|Laterite, Red Soil": {
+      "fert": 907250.68,
+      "pest": 2199.84,
+      "yield": 1.8618,
+      "prod": 16568.0
+    },
+    "West Bengal|Red Soil": {
+      "fert": 631572.9,
+      "pest": 1293.83,
+      "yield": 0.5437,
+      "prod": 3202.5
+    },
+    "West Bengal|Red Soil, Alluvial": {
+      "fert": 314997.3,
+      "pest": 693.11,
+      "yield": 1.016,
+      "prod": 2125.0
+    },
+    "West Bengal|Red Soil, Laterite": {
+      "fert": 531042.8,
+      "pest": 1168.02,
+      "yield": 0.694,
+      "prod": 2929.0
+    }
+  },
+  "by_soil": {
+    "Alluvial": {
+      "fert": 720393.34,
+      "pest": 1358.32,
+      "yield": 1.0692,
+      "prod": 6609.5
+    },
+    "Alluvial, Black Soil": {
+      "fert": 10240371.6,
+      "pest": 20160.0,
+      "yield": 1.185,
+      "prod": 124900.0
+    },
+    "Alluvial, Coastal Alluvial": {
+      "fert": 628325.0,
+      "pest": 1160.33,
+      "yield": 3.05,
+      "prod": 13451.0
+    },
+    "Alluvial, Laterite": {
+      "fert": 2574880.46,
+      "pest": 5380.98,
+      "yield": 7.9033,
+      "prod": 132305.0
+    },
+    "Alluvial, Red Soil": {
+      "fert": 2142525.0,
+      "pest": 4143.69,
+      "yield": 0.9925,
+      "prod": 21356.0
+    },
+    "Arid Soil, Alluvial": {
+      "fert": 21632442.4,
+      "pest": 40634.0,
+      "yield": 0.7953,
+      "prod": 131148.5
+    },
+    "Black Soil": {
+      "fert": 16920712.0,
+      "pest": 33024.0,
+      "yield": 0.7979,
+      "prod": 101640.0
+    },
+    "Black Soil, Alluvial": {
+      "fert": 11795403.27,
+      "pest": 22074.58,
+      "yield": 1.4242,
+      "prod": 128477.0
+    },
+    "Black Soil, Red Soil": {
+      "fert": 7681820.16,
+      "pest": 14903.13,
+      "yield": 0.9875,
+      "prod": 78670.0
+    },
+    "Coastal Alluvial": {
+      "fert": 4534532.08,
+      "pest": 9097.62,
+      "yield": 2.4217,
+      "prod": 103910.0
+    },
+    "Forest Soil": {
+      "fert": 114432.0,
+      "pest": 72.0,
+      "yield": 0.4825,
+      "prod": 150.0
+    },
+    "Forest Soil, Laterite": {
+      "fert": 147940.8,
+      "pest": 300.63,
+      "yield": 0.7109,
+      "prod": 681.0
+    },
+    "Laterite": {
+      "fert": 1155694.74,
+      "pest": 2387.7,
+      "yield": 1.2446,
+      "prod": 19448.0
+    },
+    "Laterite, Coastal Alluvial": {
+      "fert": 8232515.9,
+      "pest": 16056.29,
+      "yield": 0.5843,
+      "prod": 35285.0
+    },
+    "Laterite, Red Soil": {
+      "fert": 7746952.78,
+      "pest": 8185.32,
+      "yield": 6.2133,
+      "prod": 39956.0
+    },
+    "Red Soil": {
+      "fert": 1192170.0,
+      "pest": 2402.5,
+      "yield": 0.9594,
+      "prod": 15245.0
+    },
+    "Red Soil, Alluvial": {
+      "fert": 2006365.41,
+      "pest": 3807.42,
+      "yield": 0.909,
+      "prod": 13430.5
+    },
+    "Red Soil, Black Soil": {
+      "fert": 6522226.8,
+      "pest": 13526.93,
+      "yield": 0.7572,
+      "prod": 51057.5
+    },
+    "Red Soil, Laterite": {
+      "fert": 3622028.42,
+      "pest": 6406.74,
+      "yield": 0.6374,
+      "prod": 20324.0
+    }
+  },
+  "global": {
+    "fert": 1856726.6,
+    "pest": 3612.9449999999997,
+    "yield": 1.0153272725,
+    "prod": 19901.5
+  }
+}
